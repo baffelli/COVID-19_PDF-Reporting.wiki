@@ -1,4 +1,4 @@
-Al momento le dichiarazioni di referto clinico per i casi di COVID 2019 messe a disposizione dall'OFSP non possono essere compilate elettronicamente. Tramite questa pagina, ne mettiamo a disposizione una versione compilable al computer. Per un funzionamento ottimale, si consiglia di impiegare Adobe Acrobat Reader  (https://get.adobe.com/de/reader/).
+Al momento non è possibile compilare elettronicamente le dichiarazioni di referto clinico per i casi di COVID 2019 messe a disposizione dall'OFSP. Qui è disponibile una versione compilable al computer frutto di una collaborazione di diversi autori. Per un funzionamento ottimale, si consiglia di impiegare Adobe Acrobat Reader  (https://get.adobe.com/de/reader/).
 
 Vi preghiamo di considerare *attentamente* le indicazioni seguenti:
 - Si tratta di un'inizativa autonoma: *non abbiamo ricevuto alcun permesso o richiesta dall'OFSP* concernente la digitalizzazione delle dichiarazioni.
